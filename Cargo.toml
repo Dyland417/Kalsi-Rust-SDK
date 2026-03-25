@@ -1,0 +1,7 @@
+[package]
+name = "kalshi_project"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+kalshi-rs = "0.2.2"
